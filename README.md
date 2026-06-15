@@ -188,8 +188,3 @@ playtime, games played, highest score) shown on the high‑score screen. All per
   (e.g. add a new `IGoatBehavior`, a new achievement definition, or a new sound in one place).
 
 ---
-
-## Credits
-
-Original concept and sprite art: the **FP‑PBO Goat Hunting** team. Refactor, architecture,
-gameplay systems, audio synthesis, UI and feature work: v2.0 enhancement pass.
