@@ -1,0 +1,16 @@
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\bin\Debug\net8.0-windows\GoatHunting.exe
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\bin\Debug\net8.0-windows\GoatHunting.deps.json
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\bin\Debug\net8.0-windows\GoatHunting.runtimeconfig.json
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\bin\Debug\net8.0-windows\GoatHunting.dll
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\bin\Debug\net8.0-windows\GoatHunting.pdb
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.Resource.resources
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.csproj.GenerateResource.cache
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.GeneratedMSBuildEditorConfig.editorconfig
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.AssemblyInfoInputs.cache
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.AssemblyInfo.cs
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.csproj.CoreCompileInputs.cache
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.dll
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\refint\GoatHunting.dll
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.pdb
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\GoatHunting.genruntimeconfig.cache
+C:\ITS\Apple\Project 3\GoatHunting\GoatHunting\obj\Debug\net8.0-windows\ref\GoatHunting.dll
