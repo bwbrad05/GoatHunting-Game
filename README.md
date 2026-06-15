@@ -5,18 +5,6 @@ hunter defending against waves of goats that home in from every edge of the fore
 them before they reach you, chain kills for combo multipliers, land headshots, climb the
 leaderboard, and unlock achievements.
 
-This repository is a **refactor and enhancement** of the original
-[FP‑PBO‑GoatHunting](https://github.com/bwbrad05/FP-PBO-GoatHunting-Newest) student project.
-The original gameplay concept is fully preserved — the game was *transformed*, not rewritten
-from scratch.
-
-> **A note on language.** The improvement brief was written for "Java", but the actual
-> repository is a C#/WinForms project. Porting WinForms to Java would have meant a
-> from‑scratch rewrite in a different UI toolkit — exactly what the brief said *not* to do, and
-> it would have broken every existing mechanic. The right reading of "transform, don't rewrite"
-> is therefore to refactor **in place, in C#**. All modern best‑practice goals from the brief
-> (SOLID, separation of concerns, configurability, performance) apply identically.
-
 ---
 
 ## How to build and run
